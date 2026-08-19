@@ -1,0 +1,31 @@
+# Runtime / generated
+temp/
+models/*.bin
+models/*.gguf
+*.log
+
+# whisper.cpp build artifacts
+whisper.cpp/build/
+whisper.cpp/models/
+whisper.cpp/.cache/
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+.venv/
+venv/
+env/
+*.egg-info/
+dist/
+.eggs/
+
+# IDE
+.vscode/
+.idea/
+.cursor/
+*.swp
+
+# OS
+.DS_Store
+Thumbs.db
