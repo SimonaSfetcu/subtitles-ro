@@ -11,7 +11,7 @@ echo.
 SET ROOT=%~dp0
 SET WHISPER_BIN=%ROOT%whisper.cpp\build\bin\Release
 SET MODELS_DIR=%ROOT%models
-SET RELEASE_URL=https://github.com/SimonaSfetcu/subtitles-ro/releases/download/v1.0.0/whisper-bin-x64.zip
+SET RELEASE_URL=https://github.com/ggerganov/whisper.cpp/releases/download/v1.9.1/whisper-bin-x64.zip
 
 REM ── Python dependencies ───────────────────────────────────
 echo ^> Installing Python dependencies...
